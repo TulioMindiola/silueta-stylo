@@ -1,0 +1,8 @@
+propuesta/
+raw/
+.taste-skill/
+.claude/
+LEEME.md
+tools/
+__pycache__/
+*.pyc
